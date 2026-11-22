@@ -67,7 +67,7 @@ pygmentsCodefencesGuessSyntax = true
 
 [[menu.main]]
     name = "Wentao"
-    url = "wentao/"
+    url = "academy/"
     weight = 3
 
 [[menu.main]]
