@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#191616">
+  <meta name="description" content="See Screen Translate turn Japanese manga speech bubbles into English right on your Android screen.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Read Japanese manga in English | Screen Translate">
+  <meta property="og:description" content="Watch an eight-second demo of Japanese manga translated directly on an Android screen.">
+  <meta property="og:url" content="https://wtao.top/screentranslate/manga-demo/">
+  <meta property="og:image" content="https://wtao.top/screentranslate/manga-demo/manga-demo.webp">
+  <meta property="og:image:alt" content="A Japanese manga page showing an English translation in a speech bubble.">
+  <title>Read Japanese manga in English | Screen Translate</title>
+  <link rel="stylesheet" href="manga.css">
+  <script src="manga.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="/screentranslate/">Screen Translate</a>
+    <span>Android</span>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="pitch">
+        <h1 id="headline">Read Japanese manga in English, right on the page.</h1>
+        <p>Tap the floating button to see English over vertical Japanese text while you stay in your reader.</p>
+        <div class="choices" aria-label="Get Screen Translate on Google Play">
+          <a class="choice primary" data-edition="paid"
+             href="https://play.google.com/store/apps/details?id=com.lomoware.screen_translate">
+            <strong>Buy Screen Translate</strong>
+            <span>One-time purchase · No daily limit</span>
+          </a>
+          <a class="choice secondary" data-edition="lite"
+             href="https://play.google.com/store/apps/details?id=com.lomoware.screen_translate.lite">
+            <strong>Try Lite free</strong>
+            <span>5 free translations a day · Optional Pro unlock</span>
+          </a>
+        </div>
+        <section class="measurement" id="measurement" aria-label="Analytics preferences" hidden>
+          <p>Allow optional analytics to help us see which Google Play links are useful.</p>
+          <div class="measurement-actions">
+            <button type="button" id="accept-measurement">Allow analytics</button>
+            <button type="button" id="skip-measurement">Skip</button>
+          </div>
+        </section>
+      </div>
+      <figure class="demo">
+        <video controls playsinline preload="none" poster="manga-demo.webp"
+               width="432" height="960" aria-label="Screen Translate playing a manga translation demo">
+          <source src="manga-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption>Japanese speech bubbles switch to English in a live Android recording.</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a href="/screentranslate/privacy.html">Privacy</a>
+    <button type="button" id="measurement-settings" hidden>Analytics settings</button>
+  </footer>
+</body>
+</html>
