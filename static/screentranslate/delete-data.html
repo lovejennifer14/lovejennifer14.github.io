@@ -46,11 +46,12 @@ h2:target { background: var(--code); }
 
 <h2 id="what-we-hold">What data we hold</h2>
 <p>The apps have no user accounts. We don't ask for your name, email address or phone number, and we don't store the text on your screen, your translations or your screenshots.</p>
-<p>The data that leaves your device is handled by Google Firebase on our behalf:</p>
+<p>Most data that leaves your device is handled by Google Firebase on our behalf. In the optional Cloud mode, recognized text is sent to our server for translation and is not stored (see below); our server keeps request metadata logs for 30 days.</p>
 <ul>
 <li><strong>Firebase Analytics:</strong> usage events (screens, sessions, language, mode, counts, durations, error types and, in Lite, purchase events), diagnostics and an approximate location worked out from your IP address. Events are tied to random IDs created for each app install, not to your name.</li>
 <li><strong>Firebase Crashlytics:</strong> crash logs and diagnostic details (device model, OS version, app version and similar), tied to a random installation ID.</li>
-<li><strong>Paid app version 1.2.5 only:</strong> the Android Advertising ID may be accessed through Firebase, for analytics only. Lite does not access it.</li>
+<li>We do not collect the Android Advertising ID.</li>
+<li><strong>Cloud mode only:</strong> request metadata logs on our server (time, IP address, languages, lengths, status — never the text itself), kept for 30 days, and a random Cloud install ID sent with each translation request for rate limiting.</li>
 </ul>
 
 <h2 id="deleted">What is deleted and when</h2>
@@ -61,13 +62,13 @@ h2:target { background: var(--code); }
 <li><strong>Kept:</strong> we may need to keep some records, such as order records required for tax and accounting purposes.</li>
 </ul>
 
-<h2 id="cloud-ai">Cloud AI mode (Zhipu AI)</h2>
-<p>Cloud AI mode is optional. Only if you turn it on and enter your own Zhipu AI (BigModel, open.bigmodel.cn) API key is the recognized text sent from your device to Zhipu AI to be translated. We don't receive or store that text. Zhipu's own privacy policy applies to it; to delete data held by Zhipu, use the options in <a href="https://docs.bigmodel.cn/cn/terms/privacy-policy">Zhipu's privacy policy</a>.</p>
+<h2 id="cloud">Cloud mode</h2>
+<p>Cloud mode is optional. Only if you select it is the recognized text sent over an encrypted connection to our server (translate.wtao.top) to be translated. Our server usually passes the text to Groq, an AI inference provider, under Zero Data Retention — Groq does not store the text or use it for training — and otherwise translates it with models on our own server. We don't store or log the text, so there is nothing to delete. Our server keeps request metadata logs (time, IP address, languages, lengths, status) for 30 days, then deletes them. Quick and AI Enhanced modes never send text off your device.</p>
 
 <h2 id="device">Data on your device</h2>
 <ul>
-<li><strong>Uninstalling the app</strong> removes everything it stored on your device, including language packs, settings and your saved Zhipu API key, and stops all further collection.</li>
-<li><strong>Clearing app data</strong> (Android Settings → Apps → [app name] → Storage → Clear data) deletes your settings and saved API key and resets the app's Firebase IDs.</li>
+<li><strong>Uninstalling the app</strong> removes everything it stored on your device, including language packs and settings, and stops all further collection. The updated app deletes any previously saved Zhipu API key on first launch.</li>
+<li><strong>Clearing app data</strong> (Android Settings → Apps → [app name] → Storage → Clear data) deletes your settings and resets the app's Firebase IDs and Cloud install ID.</li>
 </ul>
 <p>Uninstalling or clearing data doesn't delete data already sent to Firebase. That data is deleted at the end of the retention periods in our Privacy Policy, or sooner if you email us.</p>
 
