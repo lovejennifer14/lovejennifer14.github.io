@@ -2,6 +2,7 @@
   "use strict";
 
   const measurementId = "G-89JB2JVTTQ";
+  const siteMeasurementId = "G-Z2G11N82NH"; // WTAO Websites property, same consent
   const experimentKey = "screen_translate_manga_demo_v1";
   const arms = ["paid-first", "lite-first"];
   const query = new URLSearchParams(location.search);
@@ -73,12 +74,17 @@
 
   function enableMeasurement() {
     window["ga-disable-" + measurementId] = false;
+    window["ga-disable-" + siteMeasurementId] = false;
     if (!tagLoaded) {
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { window.dataLayer.push(arguments); };
       window.gtag("js", new Date());
       window.gtag("config", measurementId, {
         send_page_view: false,
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false,
+      });
+      window.gtag("config", siteMeasurementId, {
         allow_google_signals: false,
         allow_ad_personalization_signals: false,
       });
@@ -104,6 +110,7 @@
       enableMeasurement();
     } else {
       window["ga-disable-" + measurementId] = true;
+      window["ga-disable-" + siteMeasurementId] = true;
       try { window.localStorage.removeItem(armKey); } catch { /* Storage is unavailable. */ }
     }
   }
@@ -122,6 +129,7 @@
     link.addEventListener("click", (event) => {
       if (consent !== "allow") return;
       const name = link.dataset.edition + "_click";
+      window.gtag("event", "store_click", {store: "google_play", edition: link.dataset.edition, page_path: location.pathname, send_to: siteMeasurementId});
       if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
         record(name);
         return;
