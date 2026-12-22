@@ -3,16 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <meta name="theme-color" content="#191616">
-  <meta name="description" content="See Screen Translate turn Japanese manga speech bubbles into English right on your Android screen.">
+  <meta name="description" content="Read raw Japanese manga in English on Android. Screen Translate overlays English on vertical Japanese speech bubbles, right in your reader app. On-device offline mode, one-time purchase, no subscription.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Read Japanese manga in English | Screen Translate">
   <meta property="og:description" content="Watch an eight-second demo of Japanese manga translated directly on an Android screen.">
   <meta property="og:url" content="https://wtao.top/screentranslate/manga-demo/">
   <meta property="og:image" content="https://wtao.top/screentranslate/manga-demo/manga-demo.webp">
   <meta property="og:image:alt" content="A Japanese manga page showing an English translation in a speech bubble.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Read Japanese manga in English | Screen Translate">
+  <meta name="twitter:description" content="Watch an eight-second demo of Japanese manga translated directly on an Android screen.">
+  <meta name="twitter:image" content="https://wtao.top/screentranslate/manga-demo/manga-demo.webp">
   <title>Read Japanese manga in English | Screen Translate</title>
+  <link rel="canonical" href="https://wtao.top/screentranslate/manga-demo/">
+  <style>
+    .content { width: min(100% - 3rem, 68rem); margin-inline: auto; padding-bottom: 3.5rem; }
+    .content h2 { font: 600 clamp(1.5rem, 3vw, 2.1rem)/1.15 Georgia, serif; letter-spacing: -.02em; margin: 2.6rem 0 .8rem; }
+    .content h3 { margin: 1.4rem 0 .4rem; font-size: 1.02rem; }
+    .content p, .content li { color: var(--muted); line-height: 1.65; max-width: 46rem; }
+    .content ol, .content ul { padding-left: 1.2rem; }
+    .content a { color: var(--accent); }
+    @media (max-width: 43rem) { .content { width: min(100% - 2rem, 34rem); } }
+  </style>
   <link rel="stylesheet" href="manga.css">
   <script src="manga.js" defer></script>
 </head>
@@ -54,9 +67,39 @@
         <figcaption>Japanese speech bubbles switch to English in a live Android recording.</figcaption>
       </figure>
     </section>
-  </main>
+  
+  <section class="content">
+    <h2>How to read raw manga in English on Android</h2>
+    <p>Most manga never gets an official English release, and fan translations can lag months behind the Japanese chapters. Screen Translate is a manga translator app that works over the reader you already use: it reads the Japanese text on your screen and draws the English translation in place, so you keep reading without screenshots, app switching, or uploading pages anywhere.</p>
+    <ol>
+      <li>Open your manga or webtoon in any reader app or browser.</li>
+      <li>Tap the floating Screen Translate button.</li>
+      <li>English appears over the speech bubbles. Tap again to hide it and see the original page.</li>
+    </ol>
+    <p>Auto mode re-translates as you scroll, which suits long webtoon strips; manual mode translates only when you tap, which suits games and dense pages.</p>
+
+    <h2>Why vertical Japanese text breaks most translators</h2>
+    <p>Japanese manga text runs top to bottom in right-to-left columns, often without spaces, inside irregular speech bubbles. Camera translators and copy-paste tools mangle the reading order or fail to find the text at all. Screen Translate is built for this layout: it detects vertical columns, joins split sentences across bubbles, and places the English back over the panel so the art still reads like manga. It handles the JP / KR / CN to English direction most untranslated manga, manhwa, and webtoons need, across 50+ languages.</p>
+
+    <h2>Works in the reader you already use</h2>
+    <p>Because translation happens on screen, it works in any app that shows text: manga and webtoon readers, mobile games, chat apps, and browsers. There is no separate library to import and no account to create. If you read on planes or abroad, Quick mode downloads a language pack once and then translates fully offline.</p>
+
+    <h2>Private by design, cloud only if you choose</h2>
+    <p>Quick and AI Enhanced modes translate entirely on your phone, so what you read never leaves the device. An optional Cloud mode sends only the recognized text to our server for a more natural translation, processed under Zero Data Retention and never stored. It is off unless you turn it on.</p>
+    <p>Screen Translate is a one-time purchase: $4.99 once, no ads, no subscription, no premium tier. If you want to try it first, Lite is free for 5 translations a day. We wrote up <a href="/screentranslate/compare/">why every other screen translator wants a subscription</a> if you want the comparison.</p>
+
+    <h2>Questions</h2>
+    <h3>Can it translate vertical Japanese speech bubbles?</h3>
+    <p>Yes. Vertical right-to-left columns are the main case it is built for, as the demo above shows.</p>
+    <h3>Which apps does it work with?</h3>
+    <p>Any Android app that displays text, including manga and webtoon readers, games, and browsers. It uses Android's screen-capture permission, which the app explains before anything is captured.</p>
+    <h3>Is it a subscription?</h3>
+    <p>No. Pro is $4.99 paid once on Google Play. Lite is free with a daily limit and an optional one-time unlock.</p>
+    <p>See the full feature list on the <a href="/screentranslate/">Screen Translate page</a>.</p>
+  </section>
+</main>
   <footer class="site-footer">
-    <a href="/screentranslate/privacy.html">Privacy</a>
+    <span><a href="/screentranslate/compare/">Why no subscription?</a> · <a href="/screentranslate/privacy.html">Privacy</a></span>
     <button type="button" id="measurement-settings" hidden>Analytics settings</button>
   </footer>
 </body>
