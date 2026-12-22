@@ -45,6 +45,28 @@
   footer { padding:52px 0 40px; text-align:center; color:var(--muted); font-size:.92rem; }
   footer a { color:var(--muted); }
 </style>
+<!-- Google Analytics 4 (WTAO Websites) + conversion events, added 2026-12-21 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z2G11N82NH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z2G11N82NH');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.href || '';
+    var store = null;
+    if (href.indexOf('play.google.com') !== -1) store = 'google_play';
+    else if (href.indexOf('apps.apple.com') !== -1) store = 'app_store';
+    else if (href.indexOf('microsoft.com') !== -1 && href.indexOf('store') !== -1) store = 'microsoft_store';
+    if (store) {
+      gtag('event', 'store_click', {store: store, link_url: href, link_text: (a.textContent || '').trim().slice(0, 80), page_path: location.pathname});
+    } else if (href.indexOf('/screentranslate/manga-demo') !== -1) {
+      gtag('event', 'demo_click', {link_url: href, page_path: location.pathname});
+    }
+  });
+</script>
 </head>
 <body>
 <div class="wrap">
