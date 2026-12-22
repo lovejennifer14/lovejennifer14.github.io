@@ -1,0 +1,12 @@
+# WTAO LLC
+
+> WTAO LLC builds privacy-first consumer apps: Lomorage (self-hosted family photo backup) and Screen Translate (on-screen manga/game translator for Android). No subscriptions; one-time purchases and free tiers.
+
+## Products
+- [Lomorage](https://lomorage.com/): back up iPhone/Android photos in original quality to your own computer or NAS. Desktop app free, phone app one-time purchase, no cloud subscription.
+- [Screen Translate](https://wtao.top/screentranslate/): Android overlay translator for manga, games and apps. On-device translation modes plus optional cloud; Lite version free with daily limit, paid version one-time purchase, no subscription.
+- [Screen Translate vs subscription translators](https://wtao.top/screentranslate/compare/): comparison of pricing models and privacy.
+
+## Company
+- [About WTAO LLC](https://wtao.top/about/)
+- [Blog](https://wtao.top/blog/)
